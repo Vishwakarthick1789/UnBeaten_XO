@@ -15,7 +15,7 @@
     -fx-text-fill: #ffffff;
     -fx-font-size: 32px;
     -fx-font-weight: bold;
-    -fx-effect: dropshadow(one-pass-box, rgba(255, 255, 255, 0.2), 10, 0.5, 0, 0);
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 229, 255, 0.8), 20, 0, 0, 0);
 }
 
 .text-field {
@@ -56,6 +56,13 @@
 .error-text {
     -fx-text-fill: #ff4c4c;
     -fx-font-size: 14px;
+}
+
+.success-text {
+    -fx-text-fill: #00e676;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(two-pass-box, rgba(0, 230, 118, 0.8), 10, 0, 0, 0);
 }
 
 .stats-box {

@@ -1,9 +1,12 @@
+DROP DATABASE IF EXISTS tictactoe_db;
 CREATE DATABASE IF NOT EXISTS tictactoe_db;
 USE tictactoe_db;
 
 CREATE TABLE IF NOT EXISTS users (
     user_id VARCHAR(36) PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(100) NOT NULL,
     age INT,
     place VARCHAR(100)
 );
